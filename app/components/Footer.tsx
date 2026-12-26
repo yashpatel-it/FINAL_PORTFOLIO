@@ -11,19 +11,19 @@ const Footer: React.FC = () => {
         </p>
         
         <div className="flex justify-center gap-8 mb-16">
-          <a href="mailto:vatsalpatel0609@gmail.com" className="mono text-zinc-300 hover:text-cyan-400 transition-colors">
+          <a href="mailto:pyash3840@gmail.com" className="mono text-zinc-300 hover:text-cyan-400 transition-colors">
             Email
           </a>
-          <a href="https://github.com/IamVatsal" target="_blank" className="mono text-zinc-300 hover:text-cyan-400 transition-colors">
+          <a href="https://github.com/yashpatel-it/" target="_blank" className="mono text-zinc-300 hover:text-cyan-400 transition-colors">
             GitHub
           </a>
-          <a href="https://www.linkedin.com/in/vatsal-patel0609/" target="_blank" className="mono text-zinc-300 hover:text-cyan-400 transition-colors">
+          <a href="https://www.linkedin.com/in/yash-patel06/" target="_blank" className="mono text-zinc-300 hover:text-cyan-400 transition-colors">
             LinkedIn
           </a>
         </div>
         
         <div className="mono text-[10px] text-zinc-600 uppercase tracking-widest">
-          Designed & Built by Vatsal &copy; {new Date().getFullYear()} / No Fluff. Pure Engineering.
+          Designed & Built by Yash &copy; {new Date().getFullYear()} / No Fluff. Pure Engineering.
         </div>
       </div>
     </footer>

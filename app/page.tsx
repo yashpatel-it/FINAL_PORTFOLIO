@@ -5,6 +5,7 @@ import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Philosophy from "./components/Philosophy";
 import Footer from "./components/Footer";
+import ProfileImage from "./components/Profileimage";
 import { useEffect, useState } from "react";
 
 export default function Home() {
@@ -51,7 +52,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto flex justify-between items-center">
           <a href="/" target="_self">
             <div className="mono font-bold text-lg text-zinc-100 tracking-tighter">
-              VATSAL<span className="text-cyan-500">_</span>
+              YASH<span className="text-cyan-500">_</span>
             </div>
           </a>
           <div className="hidden md:flex gap-8 items-center">
@@ -68,7 +69,7 @@ export default function Home() {
             )}
             <a
               key="Resume"
-              href={`https://iamvatsal.github.io/My-Resume`}
+              href={`https://yashpatel-it.github.io/RESUME/resume.pdf`}
               target="_blank"
               className="mono text-[11px] uppercase tracking-widest text-zinc-500 hover:text-cyan-400 transition-colors"
             >
@@ -77,6 +78,7 @@ export default function Home() {
           </div>
         </div>
       </nav>
+      
 
       <main className="bg-zinc-950 text-zinc-100">
         <Hero />
@@ -85,7 +87,10 @@ export default function Home() {
         <Projects />
         <Philosophy />
         <Footer />
+        
       </main>
+
+      
 
       {/* Background elements */}
       <div className="fixed inset-0 pointer-events-none z-[-1] overflow-hidden">
@@ -102,5 +107,7 @@ export default function Home() {
         ></div>
       </div>
     </div>
+    
   );
 }
+

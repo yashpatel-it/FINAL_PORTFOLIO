@@ -8,7 +8,7 @@ const About: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 text-zinc-400 leading-relaxed">
         {/* <span className="text-zinc-200 font-medium"> */}
         <div>
-          <p className='mb-6'>I'm Vatsal a <span className="text-zinc-200 font-medium">Computer Engineering</span> student who enjoys understanding how systems work beneath the abstractions.</p>
+          <p className='mb-6'>I'm Yash a <span className="text-zinc-200 font-medium">IT Engineering</span> student who enjoys understanding how systems work beneath the abstractions.</p>
           <p className="mb-6">
             Many of my projects involve <span className="text-zinc-200 font-medium">rebuilding core ideas</span> rather than relying entirely on existing frameworks whether that's <span className="text-zinc-200 font-medium">implementing automatic differentiation for neural networks, writing real-time game loops,</span> or <span className="text-zinc-200 font-medium">integrating embedded hardware with backend services</span>. I find that recreating these systems exposes trade-offs that are easy to miss when using high-level abstractions alone.
             {/* I like building things from <span className="text-zinc-200 font-medium">scratch</span>. not because frameworks are bad, but because reimplementing core ideas exposes trade-offs, edge cases, and constraints that are easy to miss otherwise. That approach has shaped how I learn everything from <span className="text-zinc-200 font-medium">neural networks and backend services</span> to <span className="text-zinc-200 font-medium">games and embedded systems</span>. */}

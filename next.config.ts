@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/resume',
-        destination: 'https://iamvatsal.github.io/My-Resume',
+        destination: 'https://yashpatel-it.github.io/RESUME/resume.pdf',
         permanent: true, 
       },
     ]

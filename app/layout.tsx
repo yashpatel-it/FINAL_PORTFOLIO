@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-    title: 'Vatsal',
-    description: "Vatsal's Personal Portfolio Site",
+    title: 'Yash',
+    description: "Yash's Personal Portfolio Site",
 };
 
 export default function RootLayout({
