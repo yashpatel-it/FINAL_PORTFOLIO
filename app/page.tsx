@@ -69,7 +69,7 @@ export default function Home() {
             )}
             <a
               key="Resume"
-              href={`https://yashpatel-it.github.io/RESUME/resume.pdf`}
+              href={`https://yashpatel-it.github.io/RESUME/Yash Final Resume.pdf`}
               target="_blank"
               className="mono text-[11px] uppercase tracking-widest text-zinc-500 hover:text-cyan-400 transition-colors"
             >
